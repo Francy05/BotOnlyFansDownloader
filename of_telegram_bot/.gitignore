@@ -1,0 +1,6 @@
+# Bot Telegram
+data/
+!data/.gitkeep
+.env
+*.log
+bot.json

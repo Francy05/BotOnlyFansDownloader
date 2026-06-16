@@ -1,0 +1,3 @@
+python-telegram-bot>=21.6
+# of_chat_downloader (installare dalla cartella sibling)
+-e ../of_chat_downloader

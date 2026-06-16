@@ -1,0 +1,5 @@
+ultima-scraper-api>=2.2.45
+click>=8.1.0
+tqdm>=4.66.0
+rich>=13.7.0
+imageio-ffmpeg>=0.5.0

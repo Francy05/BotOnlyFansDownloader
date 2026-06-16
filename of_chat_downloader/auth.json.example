@@ -1,0 +1,9 @@
+{
+  "auth": {
+    "sess": "COOKIE_SESS_QUI",
+    "auth_id": "123456789",
+    "auth_uid_": "",
+    "user_agent": "Mozilla/5.0 ...",
+    "x-bc": "TOKEN_X_BC_QUI"
+  }
+}

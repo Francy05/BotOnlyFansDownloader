@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+dist/
+build/
+.pytest_cache/
+
+# Credenziali e stato (NON committare)
+**/auth.json
+**/download_state.json
+**/data/bot.json
+**/.env
+*.log
+
+# Download locali
+**/downloads/
+
+# Widevine / DRM (segreti + binari)
+**/drm_device/*
+!**/drm_device/.gitkeep
+**/mp4decrypt.exe
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
