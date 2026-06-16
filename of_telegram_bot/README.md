@@ -38,6 +38,16 @@ Copy-Item bot.example.json data\bot.json
 notepad data\bot.json
 ```
 
+Su Linux/VPS:
+
+```bash
+mkdir -p data
+cp bot.example.json data/bot.json
+nano data/bot.json
+```
+
+Oppure avvia `python main.py` una volta: crea automaticamente `data/bot.json` dal template.
+
 Contenuto di `data/bot.json`:
 
 ```json

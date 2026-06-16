@@ -18,10 +18,12 @@ from telegram.ext import (
 from bot_config import (
     ALLOWED_USER_IDS,
     BOT_TOKEN,
+    BOT_SECRETS_FILE,
     OF_DOWNLOADER_DIR,
     TELEGRAM_LOCAL_API_URL,
     TELEGRAM_USE_LOCAL_API,
     bot_config_help,
+    ensure_bot_secrets_template,
 )
 from bot_conversation import LOGIN_STEP_KEY
 from handlers.login import login_cancel, login_text_handler
@@ -37,6 +39,13 @@ logger = logging.getLogger(__name__)
 
 
 def _validate_env() -> None:
+    if ensure_bot_secrets_template():
+        logger.error(
+            "Creato %s dal template. Modifica token e user ID, poi riavvia.\n%s",
+            BOT_SECRETS_FILE,
+            bot_config_help(),
+        )
+        sys.exit(1)
     if not BOT_TOKEN:
         logger.error("Token bot mancante. %s", bot_config_help())
         sys.exit(1)

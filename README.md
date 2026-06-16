@@ -29,6 +29,7 @@ cd ../of_telegram_bot
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
+mkdir -p data
 cp bot.example.json data/bot.json
 nano data/bot.json   # token, allowed_user_ids, local_api_url (opzionale)
 
